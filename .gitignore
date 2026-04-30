@@ -1,0 +1,41 @@
+# --- Python Environment ---
+.venv/
+venv/
+env/
+bin/
+lib/
+share/
+include/
+pyvenv.cfg
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# --- DTSR Project Specifics ---
+# Ignore the thousands of snapshots and temporary detection videos
+backend/snapshots/
+backend/*.mp4
+backend/*.avi
+backend/*.jpg
+backend/*.png
+
+# --- YOLO/Ultralytics Specifics ---
+# Ignore training logs and temp files, but keep your best model
+backend/runs/detect/*/args.yaml
+backend/runs/detect/*/events.out.tfevents.*
+backend/runs/detect/*/last.pt
+# Note: Do NOT ignore best.pt so it gets backed up
+
+# --- Frontend (React Native) ---
+node_modules/
+frontend/dtsr-mobile/node_modules/
+.expo/
+dist/
+web-build/
+
+# --- Database & OS ---
+*.db
+*.sqlite3
+.DS_Store
+Thumbs.db
